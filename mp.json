@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Singari from DUDE(Telugu)",
+    "artist": "Telugu",
+    "image": "/musicplayer/images/ss1.png",
+    "audio": "/musicplayer/audio/singari.mp3"
+  },
+  {
+    "title": "Running up That Hill By Kate Bush",
+    "artist": "Kate Bush",
+    "image": "/musicplayer/images/ss2.png",
+    "audio": "/musicplayer/audio/runninguphill.mp3"
+  },
+  {
+    "title": "Lose My Mind from F1:The Movie",
+    "artist": "Don Toliver ft Doja Cat",
+    "image": "/musicplayer/images/ss3.png",
+    "audio": "/musicplayer/audio/Don_Toliver_Ft_Doja_Cat_-_Lose_My_Mind_Offblogmedia.com.mp3"
+  },
+  {
+    "title": "End of Beginning By Djo",
+    "artist": "Steve Harrington/Joe Kerry",
+    "image": "/musicplayer/images/ss4.png",
+    "audio": "/musicplayer/audio/End_Of_Beginning.mp3"
+  }
+]

@@ -1,0 +1,141 @@
+body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.div1{
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 70%;
+    height: 100%;
+    color: #1DB954;
+    background: #191414;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;    
+}
+.div2{
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 30%;
+    height: 100%;
+    background: #1DB954;
+    color: #191414;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+.main-div{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;     /* prevents overflowing */
+    gap: 20px;           /* spacing between images */
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.list img {
+    width: 250px;        /* adjust size */
+    height: 250px;
+    object-fit: cover;   /* keeps image looking clean */
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.list img:hover{
+    transform: scale(1.1);
+}
+.list button{
+    transition: transform 0.3s ;
+}
+.list button:hover{
+    background-color:#1DB954 ;
+    color: #191414;
+    border-radius: 5px;
+    transform: scale(1.4);
+}
+#adimage{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+.div1 h1{
+    font-size: 60px;
+}
+.div1 h1 > img{
+    width: 120px;
+    height: 60px;
+}
+.form1 input[type="text"]{
+    width: 300px;
+    height: 40px;
+    background: #000;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    border: 1px solid white;
+    transition: transform 0.3s;
+}
+.form1 input[type="text"]:hover{
+    transform: scale(1.1);
+}
+.btns{
+
+    display: flex;
+    gap: 70px;
+}
+.btns button{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+#progress{
+    width: 70%;
+    height: 6px;
+    accent-color: black;
+    cursor: pointer;
+}
+.pb{
+    width: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+}
+.div2 marquee{
+    font-size: 30px;
+}
+.search-results {
+    background: white;
+    width: 300px;
+    position: absolute;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    display: none;
+    z-index: 100;
+}
+
+.search-item {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.search-item:hover {
+    background: #eee;
+}
+

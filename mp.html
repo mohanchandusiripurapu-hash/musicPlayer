@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="mp.css">
+</head>
+
+<body>
+    <div class="main-div">
+        <div class="div1">
+            <h1> Music Player</h1>
+            <div class="form1">
+                <form action="">
+                    <input type="text" placeholder="Search a Song" id="searchbar">
+                </form>
+                <div id="searchresults" class="search-results"></div>
+            </div>
+            <div class="list">
+                <div>
+                    <img src="/musicplayer/images/ss1.png" alt="">
+                    <p>Singari from DUDE(Telugu)</p>
+                    <button id="plybtn" class="playbtn">▶ Play</button>
+                </div>
+                <div>
+                    <img src="/musicplayer/images/ss2.png" alt="">
+                    <p>Running up Hill By Kate Bush</p>
+                    <button id="plybtn" class="playbtn">▶ Play</button>
+                </div>
+                <div>
+                    <img src="/musicplayer/images/ss3.png" alt="">
+                    <p>Lose My Mind from F1:The Moive</p>
+                    <button id="plybtn" class="playbtn">▶ Play</button>
+                </div>
+                <div>
+                    <img src="/musicplayer/images/ss4.png" alt="">
+                    <p>End of Beginning</p>
+                    <button id="plybtn" class="playbtn">▶ Play</button>
+                </div>
+            </div>
+        </div>
+        <div class="div2" id="div2">
+            <marquee behavior="scroll" direction="left" id="titlep"></marquee>
+            <img src="/musicplayer/images/music.png" alt="" id="adimage">
+            <div class="pb">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="progress" min="0" max="100" value="0">
+            <span id="totalTime">0:00</span>
+            </div>
+            <audio id="player"> </audio>
+            <div class="btns">
+                <button id="prev">⏮</button>
+                <button id="pause">⏸</button>
+                <button id="next">⏩</button>
+            </div>
+        </div>
+    </div>
+    <script src="mp.js"></script>
+</body>
+
+</html>
